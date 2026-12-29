@@ -1,0 +1,10 @@
+<resources>
+    <style name="Theme.DrinkWater" parent="Theme.Material3.Light">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#D6E9FB</item>
+        <item name="colorOnPrimaryContainer">@color/primary_dark</item>
+        <item name="colorSecondaryContainer">#D6E9FB</item>
+        <item name="colorOnSecondaryContainer">@color/primary_dark</item>
+    </style>
+</resources>
